@@ -19,7 +19,7 @@
     "@commitlint/config-conventional": "^20.0.0",
     "@deboxsoft/cpx": "^1.5.0",
     "@mdi/svg": "4.9.95",
-    "@nationalbankbelgium/code-style": "^1.11.0",
+    "@nationalbankbelgium/code-style": "^1.12.0",
     "commitizen": "^4.3.1",
     "conventional-changelog-cli": "^5.0.0",
     "cz-customizable": "^7.3.0",
